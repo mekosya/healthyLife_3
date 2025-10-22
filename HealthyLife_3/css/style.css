@@ -1,0 +1,296 @@
+/* === Theme layer for unified look (matches Home header/bg) === */
+body { background-color: #fff8e1; font-family: Arial, sans-serif; }
+.navbar.bg-warning, footer.bg-warning { background-color: #ffc107 !important; }
+.object-fit-contain { object-fit: contain; }
+.hero-section h2, .hero-section p { color:#fff; text-shadow: 2px 2px 4px rgba(0,0,0,.6); }
+/* Keep user's utilities and demos below */
+
+/* ===== PART A: SELECTORS & PRIORITY DEMONSTRATION ===== */
+/* Element selectors (lowest priority) */
+body {
+    background-color: #fff8e1;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+p { 
+    color: blue; /* Demo for priority */
+    margin-bottom: 1rem;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* Class selectors  */
+.container { 
+    width: 90%; 
+    max-width: 1000px; 
+    margin: 0 auto; 
+}
+
+.text-special { 
+    color: green !important; /* Demo for priority */
+}
+
+.highlight { 
+    background: #fff3cd; 
+    padding: 0.5em; 
+}
+
+.card {
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* ID selectors  */
+#year { 
+    font-weight: bold; 
+}
+
+#unique-paragraph { 
+    color: red; /* Demo for priority - will override class/element */
+}
+
+#medina-profile {
+    border: 3px solid #a87c5c;
+}
+
+/* ===== PART B: COLORS & FONTS ===== */
+/* Font families demonstration */
+.serif-text {
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.sans-text {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.monospace-text {
+    font-family: "Courier New", monospace;
+    background: #f8f8f8;
+    padding: 0.5rem;
+}
+
+/* Font variations */
+.bold-text { font-weight: bold; }
+.italic-text { font-style: italic; }
+.large-text { font-size: 1.5rem; }
+
+/* Color schemes */
+.primary-bg { background: #a87c5c; }
+.secondary-bg { background: #f5c390; }
+.accent-bg { background: #cc9156; }
+
+/* Link colors with hover */
+.site-header .main-nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.site-header .main-nav a:hover {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* ===== PART C: SPACING & ALIGNMENT ===== */
+/* Text alignment */
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+.text-justify { text-align: justify; }
+
+/* Spacing utilities */
+.margin-1 { margin: 1rem; }
+.padding-1 { padding: 1rem; }
+.line-height-wide { line-height: 2; }
+
+/* ===== PART D: CLASSES & IDs PRACTICAL ===== */
+/* Profile Card */
+.profile-card {
+    background: white;
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 300px;
+    transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    background: #f8f9fa;
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #a87c5c;
+}
+
+.profile-name {
+    font-family: "Times New Roman", serif;
+    color: #a87c5c;
+    margin: 1rem 0 0.5rem;
+}
+
+.profile-desc {
+    font-style: italic;
+    color: #666;
+
+}
+
+/* ===== EXISTING STYLES ENHANCED ===== */
+.site-header {
+    text-align: center;
+    padding: 20px 0;
+    background: #a87c5c;
+    border-bottom: 1px solid #ddd;
+    color: #f5c390;
+}
+
+.site-header h1 {
+    margin: 0 0 15px 0;
+    font-size: 2rem;
+    color: #f5c390;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.site-header .main-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 20px;
+}
+
+.hero-section {
+    background-image: url("https://i.pinimg.com/736x/7b/99/3e/7b993e046bab3ffc01da2e70d9f758ec.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 200px 20px;
+    color: white;
+    text-align: center;
+}
+
+.hero-section h2, .hero-section p {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.two-col .left { float: left; width: 65%; }
+.two-col .right { float: right; width: 30%; }
+.clearfix::after { content: ""; display: block; clear: both; }
+
+.site-footer { 
+    background: #cc9156; 
+    padding: 1rem 0; 
+    margin-top: 2rem; 
+    text-align: center;
+}
+
+/* Table enhancements */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+th, td {padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: #a87c5c;
+    color: white;
+}
+
+/* Form enhancements */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #a87c5c;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #8a6547;
+}
+
+/* Image hover effects */
+.hover-effect {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Details/summary styling */
+details {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details[open] {
+    border: 1px solid #a87c5c;
+}
+
+@media (max-width: 700px) {
+    .two-col .left, .two-col .right { float: none; width: 100%; }
+    .site-header .main-nav { flex-direction: column; gap: 10px; }
+}
+
+/* === Active nav highlighting (consistent across pages) === */
+.navbar .nav-link.active {
+  font-weight: 700 !important;
+  text-decoration: underline;
+  border-bottom: 3px solid rgba(0,0,0,.35);
+}
+.navbar .nav-link:not(.active):hover {
+  text-decoration: underline;
+}
